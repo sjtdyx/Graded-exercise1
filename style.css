@@ -1,0 +1,180 @@
+/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.section {
+  height: 100vh;
+  padding: 100px 50px;
+  font-size: 32px;
+}
+
+
+.hero {
+  height: 100vh;
+  background: url('../images/bg.jpg') center/cover no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+  font-size: 48px;
+  font-weight: bold;
+}
+
+
+
+
+
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: transparent;
+  padding: 10px 20px;
+}
+
+
+.nav-box {
+  max-width: 1200px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns:1fr 1fr;
+  align-items: center;
+  justify-items: center;
+
+  padding: 18px 40px;
+
+  background: #d9b1b1;  
+  border-radius: 12px;
+
+}
+
+
+.nav-box a {
+  text-decoration: none;
+  color: #5a2d2d;
+  letter-spacing: 1px;
+  font-weight: 600;
+
+  transition: 0.3s;
+}
+
+.nav-links{
+    gap:0.55rem;
+}
+
+
+.nav-box a:hover {
+  color: white;
+}
+
+.movies-discription {
+  text-align: center;
+  font-size: 28px;
+  margin: 20px 0;
+  color: #5a2d2d;
+}
+
+.movies-container h2{
+    text-align:center;
+}
+
+.movies-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  position: relative;
+  width: 220px;
+  height: 320px;
+  overflow: hidden;
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0, 0, 0, 0.6); 
+
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  padding: 15px;
+  text-align: center;
+
+  
+  opacity: 0;
+  visibility: hidden;
+
+  transition: 0.3s;
+}
+
+
+.card:hover .overlay {
+  opacity: 1;
+  visibility: visible;
+}
+
+.maestro-container{
+max-width:1100px;
+margin: auto;
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 40px;
+
+
+}
+.maestro-image img {
+  width: 250px;   
+  border-radius: 12px;
+}
+
+.maestro-quote {
+  flex: 1;   
+
+  background: #f5e6e6;
+  padding: 30px;
+
+  border-radius: 12px;
+
+  font-size: 18px;
+  line-height: 1.6;
+
+  transition: 0.3s;
+}
+.maestro-quote:hover {
+  background: #d9b1b1;
+}
+
+
+.maestro-quote h4 {
+  margin-top: 15px;
+  text-align: right;
+  font-weight: normal;
+  color: hsl(0, 85%, 3%);
+}
+
