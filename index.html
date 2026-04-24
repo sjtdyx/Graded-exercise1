@@ -1,9 +1,27 @@
-
-<link rel="stylesheet" href="style.css">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Ghibli</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 <section class="hero">
-  <h1>My Ghibli</h1>
-</section>
+  <div class="hero-bg"></div>
+    <video class="hero-video" autoplay muted loop playsinline controls>
+        <source src="assets/ghibli-comp.mp4" type="video/mp4">
+    </video>
 
+<div class="video-progress-bar" id="videoProgressBar">
+        <div class="video-progress-fill" id="videoProgressFill"></div>
+      </div>
+    </div>
+    <div class="hero-content">
+        <h1>My Ghibli</h1>
+        <img src="assets/ponyo.gif" alt="Ponyo" class="ponyo-gif">
+    </div>
+</section>
 
 <nav class="navbar">
   <div class="nav-box">
@@ -12,17 +30,8 @@
   </div>
 </nav>
 
-
- 
-
-
-<section class="movies" id="movies" >
-
-  
- 
+<section class="movies" id="movies" > 
     <div class="movies-container">
-
-    
       <article class="card">
         <img src="assets/boy-and-heron.png" alt="boy-and-heron">
         <div class="overlay">
@@ -132,17 +141,17 @@
 
        <article class="card">
        <img src="assets/marnie.png" alt="When Marnie Was There">
-       <div class="overlay">
-       <h3>When Marnie Was There</h3>
-       <p>A lonely girl befriends a mysterious blonde girl in an abandoned mansion, unearthing deep family secrets.</p>
-       </div>
-</article>
+        <div class="overlay">
+        <h3>When Marnie Was There</h3>
+        <p>A lonely girl befriends a mysterious blonde girl in an abandoned mansion, unearthing deep family secrets.</p>
+        </div>
+    </article>
 
 
      </div>
   </section>
 
-<section id="maestro" class="section">
+<section id="maestro" class="maestro-container">
     <div class="maestro-container" id="maestro">
         <div class="maestro-image">
             <img src="assets/hayao-miyazaki.webp" alt="hayao-miyazaki">
@@ -150,9 +159,16 @@
 
         <div class="maestro-quote">
             <p>"Life is a winking light in the darkness."</p>
-
             <h4>--HAOYAO MIYAZAKI</h4>
         </div>
     </div>
- 
-</section>
+</section>  
+
+</body>
+
+<footer>
+    <div class="footer-container">
+        <p>&copy; 2026 My Ghibli. Designed by Co&Code</p>
+    </div>
+</footer>
+</html>
